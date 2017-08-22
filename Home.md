@@ -1,1 +1,1 @@
-[[ [EN] Selectors ]]
+ [[ [EN] Selectors ]], [[ [RU] Селекторы ]]
