@@ -1,5 +1,5 @@
 # Selector class
-Selector class functionality in `bjs` is based on `querySelectorAll` function. If you are using jQuery note that some selectors are provided by jQuery extensions (see links section below)
+`Selector` class functionality in `bjs` is based on `querySelectorAll` function and `Array` class. If you are using `jQuery` note that some selectors are provided by `jQuery` extensions (see links section below).
 
 # Usage
 ```js
@@ -9,11 +9,11 @@ or
 ```js
 let inputs = bjs('input');
 ```
-or if you do not use jQuery
+or if you do not use `jQuery`
 ```js
 let inputs = $('input');
 ```
-also creates instance of Selector class
+also creates instance of `Selector` class.
 
 # Links
 [jQuery Selector Extensions](http://api.jquery.com/category/selectors/jquery-selector-extensions/)
