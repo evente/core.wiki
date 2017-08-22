@@ -1,4 +1,3 @@
-# Selector class
 `Selector` class functionality in `bjs` is based on `querySelectorAll` function and `Array` class. If you are using `jQuery` note that some selectors are provided by `jQuery` extensions (see links section below).
 
 # Usage
