@@ -2,7 +2,7 @@
 
 # Methods
 - Constructors [[ constructor | [EN] Selector class#constructor ]]
-- Working with classes [[ addClass | [EN] Selector class#addClass ]]
+- Working with classes [[ addClass | [EN] Selector class#addclass ]]
 - Working with attributes [[ attr | [EN] Selector class#attr ]]
 
 ## constructor
