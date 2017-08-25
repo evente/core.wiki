@@ -6,20 +6,20 @@
 - Working with attributes [[ attr | [EN] Selector class#attr ]]
 
 ## constructor
-### Input parameters
+### Parameters
 1. `CSS` selector or array of `HTMLElement` objects or single `HTMLElement` object
 2. `Selector` object which is base for new object
 ### Returned value
 `Selector` object
 
 ## addClass
-### Input parameters
+### Parameters
 1. String of `CSS` classes separated by space symbol or array of strings of `CSS` classes
 ### Returned value
 `this`
 
 ## attr
-### Input parameters
+### Parameters
 1. String contained attribute name
 2. New value of attribute (optional)
 ### Returned value
