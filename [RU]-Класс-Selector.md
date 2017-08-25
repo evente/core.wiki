@@ -27,7 +27,7 @@ let inputs = bjs('input');
 ```js
 let inputs = $('input');
 ```
-также создаст экземпляр объекта класса `Selector`
+также создаст экземпляр объекта класса `Selector`.
 
 # Ссылки
 [Расширения селекторов jQuery](http://api.jquery.com/category/selectors/jquery-selector-extensions/)
