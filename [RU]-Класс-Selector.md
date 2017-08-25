@@ -2,7 +2,7 @@
 
 # Методы
 - Конструкторы [[ constructor | [RU] Класс Selector#constructor ]]
-- Работа с классами [[ addClass | [RU] Класс Selector#addClass ]]
+- Работа с классами [[ addClass | [RU] Класс Selector#addclass ]]
 - Работа с атрибутами [[ attr | [RU] Класс Selector#attr ]]
 
 ## constructor
