@@ -1,6 +1,9 @@
 `Selector` class functionality in `bjs` is based on `querySelectorAll` function and `Array` class. If you are using `jQuery` note that some selectors are provided by `jQuery` extensions (see [[ Links | [EN] Selector class#Links ]] section below) but `bjs` not supported them.
 
 # Methods
+- Constructors [[ constructor | [EN] Selector class#constructor ]]
+- Working with classes [[ addClass | [EN] Selector class#addClass ]]
+- Working with attributes [[ attr | [EN] Selector class#attr ]]
 
 ## constructor
 ### Input parameters
@@ -14,6 +17,14 @@
 1. String of `CSS` classes separated by space symbol or array of strings of `CSS` classes
 ### Returned value
 `this`
+
+## attr
+### Input parameters
+1. String contained attribute name
+2. New value of attribute (optional)
+### Returned value
+- Method called with only first parameter returns array of attribute's values or value of attribute if `Selector` object contains only one element
+- Method called with both parameter returns `this` 
 
 # Usage
 ```js
