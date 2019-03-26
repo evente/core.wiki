@@ -1,4 +1,4 @@
-В `bjs` функционал класса `Selector` основан на функции `querySelectorAll` и классе `Array`. Если Вы используете `jQuery` имейте в виду, что некоторые типы селекторов являются расширениями `jQuery`  (см. раздел [[ Ссылки | [RU] Класс Selector#Ссылки ]]) и их аналогов `bjs` не имеет.
+В `rc-js` функционал класса `Selector` основан на функции `querySelectorAll` и классе `Array`. Если Вы используете `jQuery` имейте в виду, что некоторые типы селекторов являются расширениями `jQuery`  (см. раздел [[ Ссылки | [RU] Класс Selector#Ссылки ]]) и их аналогов `rc-js` не имеет.
 
 # Методы
 - [[ constructor | [RU] Класс Selector#constructor ]] - конструктор
@@ -29,11 +29,11 @@
 
 # Примеры использования
 ```js
-let inputs = new bjs.Selector('input');
+let inputs = new rc.Selector('input');
 ```
 или
 ```js
-let inputs = bjs('input');
+let inputs = rc('input');
 ```
 или если Вы не используете `jQuery`
 ```js
