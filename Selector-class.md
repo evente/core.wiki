@@ -1,9 +1,9 @@
-`Selector` class functionality in `rc-js` is based on `querySelectorAll` function and `Array` class. If you are using `jQuery` note that some selectors are provided by `jQuery` extensions (see [[ Links | [EN] Selector class#Links ]] section below) but `rc-js` not supported them.
+`Selector` class functionality in `rc-js` is based on `querySelectorAll` function and `Array` class. If you are using `jQuery` note that some selectors are provided by `jQuery` extensions (see [[ Links | Selector class#Links ]] section below) but `rc-js` not supported them.
 
 # Methods
-- Constructors [[ constructor | [EN] Selector class#constructor ]]
-- Working with classes [[ addClass | [EN] Selector class#addclass ]]
-- Working with attributes [[ attr | [EN] Selector class#attr ]]
+- Constructors [[ constructor | Selector class#constructor ]]
+- Working with classes [[ addClass | Selector class#addclass ]]
+- Working with attributes [[ attr | Selector class#attr ]]
 
 ## constructor
 ### Parameters
