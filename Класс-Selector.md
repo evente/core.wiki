@@ -1,9 +1,9 @@
-В `rc-js` функционал класса `Selector` основан на функции `querySelectorAll` и классе `Array`. Если Вы используете `jQuery` имейте в виду, что некоторые типы селекторов являются расширениями `jQuery`  (см. раздел [[ Ссылки | [RU] Класс Selector#Ссылки ]]) и их аналогов `rc-js` не имеет.
+В `rc-js` функционал класса `Selector` основан на функции `querySelectorAll` и классе `Array`. Если Вы используете `jQuery` имейте в виду, что некоторые типы селекторов являются расширениями `jQuery`  (см. раздел [[ Ссылки | Класс Selector#Ссылки ]]) и их аналогов `rc-js` не имеет.
 
 # Методы
-- [[ constructor | [RU] Класс Selector#constructor ]] - конструктор
-- [[ addClass | [RU] Класс Selector#addclass ]] - добавление класса
-- [[ attr | [RU] Класс Selector#attr ]] - получение/установка значения атрибута
+- [[ constructor | Класс Selector#constructor ]] - конструктор
+- [[ addClass | Класс Selector#addclass ]] - добавление класса
+- [[ attr | Класс Selector#attr ]] - получение/установка значения атрибута
 
 ## constructor
 ### Параметры
