@@ -1,4 +1,4 @@
-`Selector` class functionality in `rc-js` is based on `querySelectorAll` function and `Array` class. If you are using `jQuery` note that some selectors are provided by `jQuery` extensions (see [[ Links | Selector class#Links ]] section below) but `rc-js` not supported them.
+`Selector` class functionality in `relib` is based on `querySelectorAll` function and `Array` class. If you are using `jQuery` note that some selectors are provided by `jQuery` extensions (see [[ Links | Selector class#Links ]] section below) but `relib` not supported them.
 
 # Methods
 - Constructors [[ constructor | Selector class#constructor ]]
@@ -28,11 +28,11 @@
 
 # Usage
 ```js
-let inputs = new rc.Selector('input');
+let inputs = new rl.Selector('input');
 ```
 or
 ```js
-let inputs = rc('input');
+let inputs = rl('input');
 ```
 or if you do not use `jQuery`
 ```js
