@@ -1,3 +1,4 @@
-[[ [EN] App class ]], [[ [RU] Класс App ]]
-
-[[ [EN] Selector class ]], [[ [RU] Класс Selector ]]
+| EN | RU |
+|:---|:---|
+| [[ App class ]]      | [[ Класс App ]]      |
+| [[ Selector class ]] | [[ Класс Selector ]] |
